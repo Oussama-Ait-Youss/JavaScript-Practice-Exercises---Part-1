@@ -131,36 +131,36 @@ import { employees } from "./dataset.js"
 
 // ex9 (not solve yet)
 
-function getUniqueDepartments(obj) {
+// function getUniqueDepartments(obj) {
 
-    let depa = []
+//     let depa = []
 
     
 
-    for (let index = 0; index < obj.length; index++) {
+//     for (let index = 0; index < obj.length; index++) {
 
 
 
-        let checker = 0
+//         let checker = 0
 
-        for (let j = 0; j < depa.length; j++) {
-            if (depa[j] !== obj[index].department) {
+//         for (let j = 0; j < depa.length; j++) {
+//             if (depa[j] !== obj[index].department) {
 
-                checker = 1;
+//                 checker = 1;
 
 
-            }
+//             }
 
-        }
+//         }
 
-        if (checker) {
-            depa.push(obj[index].department)
-        }
+//         if (checker) {
+//             depa.push(obj[index].department)
+//         }
 
-    }
+//     }
 
-    console.log(depa)
-}
+//     console.log(depa)
+// }
 
-getUniqueDepartments(employees)
+// getUniqueDepartments(employees)
 

@@ -1,4 +1,4 @@
-export const employees = [
+const employees = [
   {
     id: 1,
     firstName: "Jean",
@@ -750,6 +750,91 @@ export const employees = [
     languages: ["French", "English", "Italian"]
   }
 ];
+
+
+
+
+
+
+
+const parent = document.getElementById('parent')
+function display(obj){
+
+
+
+    parent.innerHTML = `
+    
+      <table border="1" id="table">
+      <thead>
+      <tr>
+        <th>id</th>
+        <th>firstName</th>
+        <th>lastName</th>
+        <th>age</th>
+        <th>department</th>
+        <th>position</th>
+        <th>salary</th>
+        <th>skills</th>
+        <th>joinDate</th>
+        <th>email</th>
+        <th>projects</th>
+        <th>isActive</th>
+        <th>languages</th>
+      </tr>
+      </thead>
+      <tbody>
+    `
+    
+    
+    obj.forEach(element => {
+
+      parent.innerHTML += 
+      `
+        <tr>
+          <td>${element.id}</td>
+          <td>${element.firstName}</td>
+          <td>${element.lastName}</td>
+          <td>${element.age}</td>
+          <td>${element.department}</td>
+          <td>${element.position}</td>
+          <td>${element.salary}</td>
+          <td>${element.skills}</td>
+          <td>${element.joinDate}</td>
+          <td>${element.email}</td>
+          <td>${element.projects}</td>
+          <td>${element.isActive}</td>
+          <td>${element.languages}</td>
+        </tr>
+      `;
+    });
+    
+    parent.innerHTML += `
+    
+      </tbody></table>
+    `;
+  }
+
+  display(employees);
+
+
+  const show = document.getElementById('show')
+  const hide = document.getElementById('hide')
+
+  show.addEventListener('click',(e)=>{
+
+    parent.style.display = 'block  ';
+
+
+
+
+  })
+
+
+  hide.addEventListener('click',(e)=>{
+
+    parent.style.display = 'none';
+
+  })
 
 
 
